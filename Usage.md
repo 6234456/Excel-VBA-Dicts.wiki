@@ -5,6 +5,8 @@ It follows the logic of the normal workflow:
 2. Process the data in the memory (data process)
 3. Update the spreadsheet correspondingly (I/O)
 
+I always make the analoge of the Excel/VBA to the similar pair of HTML/JS. The selector part "$(..)" of the jquery corresponds to the I/O ( load-Function ) and the data process follows the same path as the conventional front-end solution.
+
 The I/O parts are responsible for interaction between the target worksheet and data collection.
 Among others, you can load, unload, dump the value from/to the worksheet at ease. Also, you can export the structured data in JSON-Format, which faciliates the seamless the communication between xl and web.
 
